@@ -28,6 +28,7 @@ application.properties
 .env
 .env.local
 .env.*.local
+.claude/
 
 # Java
 *.class
